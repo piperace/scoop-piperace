@@ -1,13 +1,13 @@
 {
     "architecture": {
         "64bit": {
-            "hash": "a4b382007735331d9f5d4bc6820d15e5778dd9d3176e7e89d8b220a8370a220d",
-            "url": "https://piperace-downloads.s3.us-east-1.amazonaws.com/1.7.22/piperace-windows-amd64.zip"
+            "hash": "83c43e87dace09ffc71126ec6735d34305302fce04e1d6bfa28d135598aa8368",
+            "url": "https://piperace-downloads.s3.us-east-1.amazonaws.com/1.7.23/piperace-windows-amd64.zip"
         }
     },
     "bin": "piperace.exe",
     "description": "Expose local ports through a Piperace tunnel",
     "homepage": "https://piperace.com",
     "license": "Proprietary",
-    "version": "1.7.22"
+    "version": "1.7.23"
 }
